@@ -1,0 +1,5 @@
+* [Home](Home)
+* [Getting started](Getting-Started)
+* [CLI reference](CLI-Reference)
+* [Design and scope](Design-and-Scope)
+* [Development](Development)
